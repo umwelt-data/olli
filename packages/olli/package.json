@@ -34,7 +34,7 @@
   },
   "dependencies": {
     "@umwelt-data/umwelt-utils": "^0.2.2",
-    "papaparse": "^5.4.0",
+    "papaparse": "^5.7.1",
     "solid-js": "^1.9.3",
     "topojson-client": "^3.1.0",
     "ua-parser-js": "^2.0.9",
